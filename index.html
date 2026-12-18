@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthetic Sales Dashboard</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><p class="eyebrow">Self-made demo · synthetic data</p><h1>Sales dashboard</h1></header>
+<main>
+  <section class="filters">
+    <label>Category <select id="category"><option value="all">All categories</option></select></label>
+    <label>Month <select id="month"><option value="all">All months</option></select></label>
+  </section>
+  <section class="cards">
+    <article><span>Revenue</span><strong id="revenue">$0</strong></article>
+    <article><span>Orders</span><strong id="orders">0</strong></article>
+    <article><span>Average order</span><strong id="average">$0</strong></article>
+    <article><span>Top category</span><strong id="top">—</strong></article>
+  </section>
+  <section class="panel"><h2>Revenue by month</h2><canvas id="chart" width="900" height="360" aria-label="Bar chart of revenue by month"></canvas></section>
+  <section class="panel"><h2>Filtered rows</h2><div class="table-wrap"><table><thead><tr><th>Month</th><th>Category</th><th>Orders</th><th>Revenue</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</main>
+<script src="app.js"></script>
+</body></html>
